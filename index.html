@@ -1,0 +1,96 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Echoes of the Mountains</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- HOME PAGE -->
+    <main id="home" class="screen home-screen">
+        <div class="overlay"></div>
+
+        <div class="home-content">
+            <p class="intro">A JOURNEY THROUGH BALTISTAN</p>
+
+            <h1>Echoes of the Mountains</h1>
+
+            <p class="subtitle">
+                Where forgotten songs meet the silence of the mountains.
+            </p>
+
+            <button class="begin-button" onclick="openJourney()">
+                Begin the Journey →
+            </button>
+        </div>
+
+        <p class="bottom-text">POETRY · MEMORY · LANDSCAPE</p>
+    </main>
+
+
+    <!-- BALTI WORD LANDSCAPE -->
+    <section id="journey" class="screen journey-screen">
+
+        <button class="home-button" onclick="goHome()">
+            ← Back Home
+        </button>
+
+        <h2 class="journey-title">Echoes of Balti Words</h2>
+
+        <p class="journey-subtitle">
+            Choose a word and follow its echoes.
+        </p> 
+
+        <!-- WORDS WILL APPEAR AUTOMATICALLY -->
+        <div class="floating-words" id="floating-words"></div>
+
+<!-- SELECTED WORD PANEL -->
+<div id="word-result" class="word-result">
+
+    <button onclick="closeWord()" class="close-button">×</button>
+
+    <h2 id="word-title"></h2>
+
+    <div class="explore-options">
+        <button onclick="showMeaning()">Meaning</button>
+        <button onclick="showContext()">Memory & Culture</button>
+        <button onclick="showImage()">Image</button>
+    </div>
+
+    <div id="word-details">
+        <p id="word-text"></p>
+
+        <div id="word-image-area" style="display: none;">
+            <img id="word-image" src="" alt="Balti landscape and cultural imagery">
+        </div>
+    </div>
+
+</div>
+
+ <!-- POETRY SECTION -->
+    <section id="poetry" class="screen">
+        <h2>Words Become Poetry</h2>
+        <p>Explore the connections between language, memory and landscape.</p>
+    </section>
+
+
+    <!-- MEMORY SECTION -->
+    <section id="memory" class="screen">
+        <h2>Echoes of Memory</h2>
+        <p>Every word carries a story.</p>
+    </section>
+
+     <audio id="bgSound" src="audio/mountain-ambience.mp3" loop preload="auto"></audio>
+<button id="soundToggle" class="sound-toggle">🔊 Sound on</button>
+
+
+    <!-- JAVASCRIPT FILES -->
+    <script src="poems.js"></script>
+    <script src="script.js"></script>
+
+</body>
+</html>
