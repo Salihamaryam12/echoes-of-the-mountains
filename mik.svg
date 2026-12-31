@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 400" width="600" height="400" role="img" aria-label="Eye">
+<defs>
+<linearGradient id="bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0c2b27"/><stop offset="1" stop-color="#16443a"/></linearGradient>
+<radialGradient id="gl" cx="0.5" cy="0.4" r="0.6"><stop offset="0" stop-color="#e9d8a6" stop-opacity="0.16"/><stop offset="1" stop-color="#e9d8a6" stop-opacity="0"/></radialGradient>
+</defs>
+<rect width="600" height="400" fill="url(#bg)"/>
+<rect width="600" height="400" fill="url(#gl)"/>
+<path d="M0 290 L80 215 L140 262 L240 180 L330 268 L420 205 L500 262 L600 222 L600 400 L0 400Z" fill="#0b2420" opacity="0.9"/>
+<path d="M0 335 L110 290 L210 330 L320 280 L430 333 L520 298 L600 332 L600 400 L0 400Z" fill="#081a17"/>
+<path d="M0 332 Q150 322 300 332 T600 330 L600 400 L0 400Z" fill="#0a211d"/>
+<path d="M140 130 Q300 50 460 130" stroke="#c9a85c" stroke-width="10" fill="none" stroke-linecap="round"/><path d="M130 200 Q300 90 470 200 Q300 310 130 200Z" fill="#f4efe0"/><circle cx="300" cy="200" r="52" fill="#4a7a63"/><circle cx="300" cy="200" r="24" fill="#0a1f1c"/><circle cx="284" cy="184" r="9" fill="#f4efe0" opacity="0.9"/><line x1="190" y1="150.0" x2="184" y2="128.0" stroke="#c9a85c" stroke-width="3" stroke-linecap="round"/><line x1="226" y1="146.0" x2="220" y2="122.0" stroke="#c9a85c" stroke-width="3" stroke-linecap="round"/><line x1="262" y1="143.0717967697245" x2="256" y2="117.60769515458674" stroke="#c9a85c" stroke-width="3" stroke-linecap="round"/><line x1="298" y1="142.0" x2="292" y2="116.0" stroke="#c9a85c" stroke-width="3" stroke-linecap="round"/><line x1="334" y1="143.0717967697245" x2="328" y2="117.60769515458674" stroke="#c9a85c" stroke-width="3" stroke-linecap="round"/><line x1="370" y1="146.0" x2="364" y2="122.0" stroke="#c9a85c" stroke-width="3" stroke-linecap="round"/><line x1="406" y1="150.0" x2="400" y2="128.0" stroke="#c9a85c" stroke-width="3" stroke-linecap="round"/>
+<text x="300" y="383" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-style="italic" font-size="20" fill="#e9d8a6" opacity="0.9">Eye</text>
+</svg>

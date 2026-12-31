@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 400" width="600" height="400" role="img" aria-label="Flower">
+<defs>
+<linearGradient id="bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0c2b27"/><stop offset="1" stop-color="#16443a"/></linearGradient>
+<radialGradient id="gl" cx="0.5" cy="0.4" r="0.6"><stop offset="0" stop-color="#e9d8a6" stop-opacity="0.16"/><stop offset="1" stop-color="#e9d8a6" stop-opacity="0"/></radialGradient>
+</defs>
+<rect width="600" height="400" fill="url(#bg)"/>
+<rect width="600" height="400" fill="url(#gl)"/>
+<path d="M0 290 L80 215 L140 262 L240 180 L330 268 L420 205 L500 262 L600 222 L600 400 L0 400Z" fill="#0b2420" opacity="0.9"/>
+<path d="M0 335 L110 290 L210 330 L320 280 L430 333 L520 298 L600 332 L600 400 L0 400Z" fill="#081a17"/>
+<path d="M0 332 Q150 322 300 332 T600 330 L600 400 L0 400Z" fill="#0a211d"/>
+<path d="M120 332 L150 250 L230 238 L286 332Z" fill="#5f6f68"/><path d="M320 332 L350 240 L450 250 L490 332Z" fill="#86968e"/><path d="M303 332 C296 270 312 230 303 170" stroke="#6fa86b" stroke-width="7" fill="none" stroke-linecap="round"/><ellipse cx="280" cy="260" rx="24" ry="9" fill="#6fa86b" transform="rotate(-30 280 260)"/><ellipse cx="328" cy="230" rx="24" ry="9" fill="#6fa86b" transform="rotate(30 328 230)"/><circle cx="303.0" cy="121.1" r="18.700000000000003" fill="#f4a9bb"/><circle cx="330.48553332092996" cy="141.06940886256402" r="18.700000000000003" fill="#f4a9bb"/><circle cx="319.9869937912525" cy="173.38059113743597" r="18.700000000000003" fill="#f4a9bb"/><circle cx="286.0130062087475" cy="173.38059113743597" r="18.700000000000003" fill="#f4a9bb"/><circle cx="275.51446667907004" cy="141.06940886256402" r="18.700000000000003" fill="#f4a9bb"/><circle cx="303" cy="150" r="11.899999999999999" fill="#e9d8a6"/>
+<text x="300" y="383" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-style="italic" font-size="20" fill="#e9d8a6" opacity="0.9">Flower</text>
+</svg>

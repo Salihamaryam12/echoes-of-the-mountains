@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 400" width="600" height="400" role="img" aria-label="Elder brother">
+<defs>
+<linearGradient id="bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0c2b27"/><stop offset="1" stop-color="#16443a"/></linearGradient>
+<radialGradient id="gl" cx="0.5" cy="0.4" r="0.6"><stop offset="0" stop-color="#e9d8a6" stop-opacity="0.16"/><stop offset="1" stop-color="#e9d8a6" stop-opacity="0"/></radialGradient>
+</defs>
+<rect width="600" height="400" fill="url(#bg)"/>
+<rect width="600" height="400" fill="url(#gl)"/>
+<path d="M0 290 L80 215 L140 262 L240 180 L330 268 L420 205 L500 262 L600 222 L600 400 L0 400Z" fill="#0b2420" opacity="0.9"/>
+<path d="M0 335 L110 290 L210 330 L320 280 L430 333 L520 298 L600 332 L600 400 L0 400Z" fill="#081a17"/>
+<path d="M0 332 Q150 322 300 332 T600 330 L600 400 L0 400Z" fill="#0a211d"/>
+<path d="M206.0 228.8 Q230 214.4 254.0 228.8 L263.6 332 L196.4 332 Z" fill="#3d6a8c"/><rect x="204.8" y="267.2" width="50.4" height="6.0" fill="#c9a85c" opacity="0.8"/><line x1="208.4" y1="233.60000000000002" x2="198.8" y2="284.0" stroke="#3d6a8c" stroke-width="10.799999999999999" stroke-linecap="round"/><circle cx="198.8" cy="284.0" r="6.0" fill="#d8a47f"/><line x1="251.6" y1="233.60000000000002" x2="302.0" y2="245.60000000000002" stroke="#3d6a8c" stroke-width="10.799999999999999" stroke-linecap="round"/><circle cx="302.0" cy="245.60000000000002" r="6.0" fill="#d8a47f"/><circle cx="230" cy="207.2" r="18.0" fill="#d8a47f"/><ellipse cx="230" cy="192.8" rx="20.4" ry="9.6" fill="#d6c79a"/><rect x="209.6" y="191.6" width="40.8" height="7.199999999999999" rx="3.5999999999999996" fill="#d6c79a" opacity="0.9"/><path d="M353.0 258.9 Q370 248.7 387.0 258.9 L393.8 332 L346.2 332 Z" fill="#e8923a"/><rect x="352.15" y="286.1" width="35.699999999999996" height="4.25" fill="#c9a85c" opacity="0.8"/><line x1="354.7" y1="262.3" x2="347.9" y2="298.0" stroke="#e8923a" stroke-width="7.6499999999999995" stroke-linecap="round"/><circle cx="347.9" cy="298.0" r="4.25" fill="#d8a47f"/><line x1="385.3" y1="262.3" x2="392.1" y2="298.0" stroke="#e8923a" stroke-width="7.6499999999999995" stroke-linecap="round"/><circle cx="392.1" cy="298.0" r="4.25" fill="#d8a47f"/><circle cx="370" cy="243.60000000000002" r="12.75" fill="#d8a47f"/><ellipse cx="370" cy="233.4" rx="14.45" ry="6.8" fill="#d6c79a"/><rect x="355.55" y="232.55" width="28.9" height="5.1" rx="2.55" fill="#d6c79a" opacity="0.9"/>
+<text x="300" y="383" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-style="italic" font-size="20" fill="#e9d8a6" opacity="0.9">Elder brother</text>
+</svg>

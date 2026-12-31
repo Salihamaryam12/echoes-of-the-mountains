@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 400" width="600" height="400" role="img" aria-label="Cat">
+<defs>
+<linearGradient id="bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0c2b27"/><stop offset="1" stop-color="#16443a"/></linearGradient>
+<radialGradient id="gl" cx="0.5" cy="0.4" r="0.6"><stop offset="0" stop-color="#e9d8a6" stop-opacity="0.16"/><stop offset="1" stop-color="#e9d8a6" stop-opacity="0"/></radialGradient>
+</defs>
+<rect width="600" height="400" fill="url(#bg)"/>
+<rect width="600" height="400" fill="url(#gl)"/>
+<path d="M0 290 L80 215 L140 262 L240 180 L330 268 L420 205 L500 262 L600 222 L600 400 L0 400Z" fill="#0b2420" opacity="0.9"/>
+<path d="M0 335 L110 290 L210 330 L320 280 L430 333 L520 298 L600 332 L600 400 L0 400Z" fill="#081a17"/>
+<path d="M0 332 Q150 322 300 332 T600 330 L600 400 L0 400Z" fill="#0a211d"/>
+<circle cx="440" cy="130" r="46" fill="#f4efe0" opacity="0.85"/><rect x="110" y="300" width="380" height="32" fill="#3a2a20"/><rect x="100" y="292" width="400" height="12" fill="#8b5a3c"/><path d="M335 290 Q420 280 395 225" stroke="#c9c2b0" stroke-width="12" fill="none" stroke-linecap="round"/><ellipse cx="300" cy="268" rx="40" ry="32" fill="#c9c2b0"/><circle cx="300" cy="222" r="24" fill="#c9c2b0"/><path d="M280 206 L276 180 L296 198Z M320 206 L324 180 L304 198Z" fill="#c9c2b0"/><circle cx="291" cy="220" r="4" fill="#0a1f1c"/><circle cx="309" cy="220" r="4" fill="#0a1f1c"/><path d="M296 230 L304 230 L300 235Z" fill="#b5533c"/><line x1="282" y1="229" x2="258" y2="224" stroke="#c9c2b0" stroke-width="1.5"/><line x1="318" y1="229" x2="342" y2="224" stroke="#c9c2b0" stroke-width="1.5"/><line x1="282" y1="235" x2="258" y2="240" stroke="#c9c2b0" stroke-width="1.5"/><line x1="318" y1="235" x2="342" y2="240" stroke="#c9c2b0" stroke-width="1.5"/>
+<text x="300" y="383" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-style="italic" font-size="20" fill="#e9d8a6" opacity="0.9">Cat</text>
+</svg>

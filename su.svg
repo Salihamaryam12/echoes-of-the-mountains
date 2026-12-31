@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 400" width="600" height="400" role="img" aria-label="Who">
+<defs>
+<linearGradient id="bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0c2b27"/><stop offset="1" stop-color="#16443a"/></linearGradient>
+<radialGradient id="gl" cx="0.5" cy="0.4" r="0.6"><stop offset="0" stop-color="#e9d8a6" stop-opacity="0.16"/><stop offset="1" stop-color="#e9d8a6" stop-opacity="0"/></radialGradient>
+</defs>
+<rect width="600" height="400" fill="url(#bg)"/>
+<rect width="600" height="400" fill="url(#gl)"/>
+<path d="M0 290 L80 215 L140 262 L240 180 L330 268 L420 205 L500 262 L600 222 L600 400 L0 400Z" fill="#0b2420" opacity="0.9"/>
+<path d="M0 335 L110 290 L210 330 L320 280 L430 333 L520 298 L600 332 L600 400 L0 400Z" fill="#081a17"/>
+<path d="M0 332 Q150 322 300 332 T600 330 L600 400 L0 400Z" fill="#0a211d"/>
+<rect x="150" y="90" width="300" height="242" fill="#5f6f68"/><path d="M230 332 V190 Q230 130 300 130 Q370 130 370 190 V332Z" fill="#d9b36a" opacity="0.55" stroke="#8b5a3c" stroke-width="8"/><path d="M279.0 241.7 Q300 229.1 321.0 241.7 L329.4 332 L270.6 332 Z" fill="#0a1f1c"/><rect x="277.95" y="275.3" width="44.1" height="5.25" fill="#c9a85c" opacity="0.8"/><line x1="281.1" y1="245.89999999999998" x2="272.7" y2="290.0" stroke="#0a1f1c" stroke-width="9.450000000000001" stroke-linecap="round"/><circle cx="272.7" cy="290.0" r="5.25" fill="#0a1f1c"/><line x1="318.9" y1="245.89999999999998" x2="327.3" y2="290.0" stroke="#0a1f1c" stroke-width="9.450000000000001" stroke-linecap="round"/><circle cx="327.3" cy="290.0" r="5.25" fill="#0a1f1c"/><circle cx="300" cy="222.8" r="15.75" fill="#0a1f1c"/><ellipse cx="300" cy="210.2" rx="17.85" ry="8.4" fill="#0a1f1c"/><rect x="282.15" y="209.14999999999998" width="35.7" height="6.300000000000001" rx="3.1500000000000004" fill="#0a1f1c" opacity="0.9"/><text x="480" y="170" text-anchor="middle" font-family="Georgia, serif" font-size="120" fill="#e9d8a6" opacity="0.9">?</text>
+<text x="300" y="383" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-style="italic" font-size="20" fill="#e9d8a6" opacity="0.9">Who</text>
+</svg>

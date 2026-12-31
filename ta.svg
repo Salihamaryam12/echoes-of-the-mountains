@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 400" width="600" height="400" role="img" aria-label="Horse">
+<defs>
+<linearGradient id="bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0c2b27"/><stop offset="1" stop-color="#16443a"/></linearGradient>
+<radialGradient id="gl" cx="0.5" cy="0.4" r="0.6"><stop offset="0" stop-color="#e9d8a6" stop-opacity="0.16"/><stop offset="1" stop-color="#e9d8a6" stop-opacity="0"/></radialGradient>
+</defs>
+<rect width="600" height="400" fill="url(#bg)"/>
+<rect width="600" height="400" fill="url(#gl)"/>
+<path d="M0 290 L80 215 L140 262 L240 180 L330 268 L420 205 L500 262 L600 222 L600 400 L0 400Z" fill="#0b2420" opacity="0.9"/>
+<path d="M0 335 L110 290 L210 330 L320 280 L430 333 L520 298 L600 332 L600 400 L0 400Z" fill="#081a17"/>
+<path d="M0 332 Q150 322 300 332 T600 330 L600 400 L0 400Z" fill="#0a211d"/>
+<ellipse cx="285" cy="232" rx="82" ry="42" fill="#8b5a3c"/><path d="M335 205 L368 120 L404 130 L396 178 L372 222Z" fill="#8b5a3c"/><ellipse cx="408" cy="124" rx="36" ry="17" transform="rotate(32 408 124)" fill="#8b5a3c"/><path d="M366 118 Q348 150 338 200" stroke="#2b1a10" stroke-width="12" fill="none" stroke-linecap="round"/><path d="M382 108 L378 88 L392 102Z" fill="#8b5a3c"/><circle cx="418" cy="126" r="3" fill="#f4efe0"/><line x1="230" y1="262" x2="226" y2="326" stroke="#8b5a3c" stroke-width="15" stroke-linecap="round"/><rect x="218" y="322" width="16" height="8" rx="3" fill="#2b1a10"/><line x1="268" y1="268" x2="266" y2="326" stroke="#8b5a3c" stroke-width="15" stroke-linecap="round"/><rect x="258" y="322" width="16" height="8" rx="3" fill="#2b1a10"/><line x1="330" y1="266" x2="338" y2="326" stroke="#8b5a3c" stroke-width="15" stroke-linecap="round"/><rect x="330" y="322" width="16" height="8" rx="3" fill="#2b1a10"/><line x1="362" y1="256" x2="374" y2="326" stroke="#8b5a3c" stroke-width="15" stroke-linecap="round"/><rect x="366" y="322" width="16" height="8" rx="3" fill="#2b1a10"/><path d="M206 214 Q170 250 182 312" stroke="#2b1a10" stroke-width="12" fill="none" stroke-linecap="round"/>
+<text x="300" y="383" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-style="italic" font-size="20" fill="#e9d8a6" opacity="0.9">Horse</text>
+</svg>

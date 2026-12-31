@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 400" width="600" height="400" role="img" aria-label="Elder sister">
+<defs>
+<linearGradient id="bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0c2b27"/><stop offset="1" stop-color="#16443a"/></linearGradient>
+<radialGradient id="gl" cx="0.5" cy="0.4" r="0.6"><stop offset="0" stop-color="#e9d8a6" stop-opacity="0.16"/><stop offset="1" stop-color="#e9d8a6" stop-opacity="0"/></radialGradient>
+</defs>
+<rect width="600" height="400" fill="url(#bg)"/>
+<rect width="600" height="400" fill="url(#gl)"/>
+<path d="M0 290 L80 215 L140 262 L240 180 L330 268 L420 205 L500 262 L600 222 L600 400 L0 400Z" fill="#0b2420" opacity="0.9"/>
+<path d="M0 335 L110 290 L210 330 L320 280 L430 333 L520 298 L600 332 L600 400 L0 400Z" fill="#081a17"/>
+<path d="M0 332 Q150 322 300 332 T600 330 L600 400 L0 400Z" fill="#0a211d"/>
+<path d="M440 400 Q470 360 520 345 T600 330" stroke="#4f9bc2" stroke-width="26" fill="none" opacity="0.8"/><path d="M220.3 243.8 L249.7 243.8 L270.7 332 L199.3 332 Z" fill="#c9893a"/><line x1="216.1" y1="245.89999999999998" x2="207.7" y2="290.0" stroke="#c9893a" stroke-width="9.450000000000001" stroke-linecap="round"/><circle cx="207.7" cy="290.0" r="5.25" fill="#d8a47f"/><line x1="253.9" y1="245.89999999999998" x2="262.3" y2="290.0" stroke="#c9893a" stroke-width="9.450000000000001" stroke-linecap="round"/><circle cx="262.3" cy="290.0" r="5.25" fill="#d8a47f"/><path d="M217.15 222.8 Q203.5 258.5 216.1 271.1 L230.8 252.2 Z" fill="#e9d8a6"/><circle cx="235" cy="222.8" r="18.900000000000002" fill="#e9d8a6"/><circle cx="238.15" cy="224.89999999999998" r="11.55" fill="#d8a47f"/><path d="M325.76 276.56 L344.24 276.56 L357.44 332 L312.56 332 Z" fill="#9c4a5a"/><line x1="323.12" y1="277.88" x2="317.84" y2="305.6" stroke="#9c4a5a" stroke-width="5.94" stroke-linecap="round"/><circle cx="317.84" cy="305.6" r="3.3000000000000003" fill="#d8a47f"/><line x1="346.88" y1="277.88" x2="352.16" y2="305.6" stroke="#9c4a5a" stroke-width="5.94" stroke-linecap="round"/><circle cx="352.16" cy="305.6" r="3.3000000000000003" fill="#d8a47f"/><path d="M323.78 263.36 Q315.2 285.8 323.12 293.72 L332.36 281.84 Z" fill="#e9d8a6"/><circle cx="335" cy="263.36" r="11.88" fill="#e9d8a6"/><circle cx="336.98" cy="264.68" r="7.260000000000001" fill="#d8a47f"/><line x1="262" y1="290" x2="318" y2="306" stroke="#d8a47f" stroke-width="6" stroke-linecap="round"/>
+<text x="300" y="383" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-style="italic" font-size="20" fill="#e9d8a6" opacity="0.9">Elder sister</text>
+</svg>

@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 400" width="600" height="400" role="img" aria-label="Maternal uncle">
+<defs>
+<linearGradient id="bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0c2b27"/><stop offset="1" stop-color="#16443a"/></linearGradient>
+<radialGradient id="gl" cx="0.5" cy="0.4" r="0.6"><stop offset="0" stop-color="#e9d8a6" stop-opacity="0.16"/><stop offset="1" stop-color="#e9d8a6" stop-opacity="0"/></radialGradient>
+</defs>
+<rect width="600" height="400" fill="url(#bg)"/>
+<rect width="600" height="400" fill="url(#gl)"/>
+<path d="M0 290 L80 215 L140 262 L240 180 L330 268 L420 205 L500 262 L600 222 L600 400 L0 400Z" fill="#0b2420" opacity="0.9"/>
+<path d="M0 335 L110 290 L210 330 L320 280 L430 333 L520 298 L600 332 L600 400 L0 400Z" fill="#081a17"/>
+<path d="M0 332 Q150 322 300 332 T600 330 L600 400 L0 400Z" fill="#0a211d"/>
+<path d="M266.0 228.8 Q290 214.4 314.0 228.8 L323.6 332 L256.4 332 Z" fill="#6b4f3a"/><rect x="264.8" y="267.2" width="50.4" height="6.0" fill="#c9a85c" opacity="0.8"/><line x1="268.4" y1="233.60000000000002" x2="222.8" y2="245.60000000000002" stroke="#6b4f3a" stroke-width="10.799999999999999" stroke-linecap="round"/><circle cx="222.8" cy="245.60000000000002" r="6.0" fill="#d8a47f"/><line x1="311.6" y1="233.60000000000002" x2="357.2" y2="245.60000000000002" stroke="#6b4f3a" stroke-width="10.799999999999999" stroke-linecap="round"/><circle cx="357.2" cy="245.60000000000002" r="6.0" fill="#d8a47f"/><circle cx="290" cy="207.2" r="18.0" fill="#d8a47f"/><path d="M275.6 212.0 Q290 245.60000000000002 304.4 212.0 Z" fill="#e7e3d8"/><ellipse cx="290" cy="192.8" rx="20.4" ry="9.6" fill="#d6c79a"/><rect x="269.6" y="191.6" width="40.8" height="7.199999999999999" rx="3.5999999999999996" fill="#d6c79a" opacity="0.9"/><path d="M443.0 303.8 Q470 350.6 497.0 303.8Z" fill="#e7dcc3"/><ellipse cx="470" cy="303.8" rx="27.0" ry="6.3" fill="#a5662f"/><rect x="461.9" y="329.0" width="16.2" height="5.4" rx="1.8" fill="#e7dcc3"/><path d="M459.0 292 q-10 -20.0 0 -30.0 q10 -20.0 0 -30.0" stroke="#f4efe0" stroke-width="4" fill="none" opacity="0.55" stroke-linecap="round"/><path d="M481.0 292 q-10 -20.0 0 -30.0 q10 -20.0 0 -30.0" stroke="#f4efe0" stroke-width="4" fill="none" opacity="0.55" stroke-linecap="round"/>
+<text x="300" y="383" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-style="italic" font-size="20" fill="#e9d8a6" opacity="0.9">Maternal uncle</text>
+</svg>

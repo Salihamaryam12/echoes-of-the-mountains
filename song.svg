@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 400" width="600" height="400" role="img" aria-label="Go">
+<defs>
+<linearGradient id="bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0c2b27"/><stop offset="1" stop-color="#16443a"/></linearGradient>
+<radialGradient id="gl" cx="0.5" cy="0.4" r="0.6"><stop offset="0" stop-color="#e9d8a6" stop-opacity="0.16"/><stop offset="1" stop-color="#e9d8a6" stop-opacity="0"/></radialGradient>
+</defs>
+<rect width="600" height="400" fill="url(#bg)"/>
+<rect width="600" height="400" fill="url(#gl)"/>
+<path d="M0 290 L80 215 L140 262 L240 180 L330 268 L420 205 L500 262 L600 222 L600 400 L0 400Z" fill="#0b2420" opacity="0.9"/>
+<path d="M0 335 L110 290 L210 330 L320 280 L430 333 L520 298 L600 332 L600 400 L0 400Z" fill="#081a17"/>
+<path d="M0 332 Q150 322 300 332 T600 330 L600 400 L0 400Z" fill="#0a211d"/>
+<path d="M300 352 C230 330 420 312 330 285 S380 230 335 195" stroke="#3a4a44" stroke-width="34" fill="none" stroke-linecap="round"/><path d="M300 352 C230 330 420 312 330 285 S380 230 335 195" stroke="#e9d8a6" stroke-width="3" stroke-dasharray="10 12" fill="none" opacity="0.6"/><line x1="367.5" y1="318" x2="367.5" y2="259.5" stroke="#8b5a3c" stroke-width="3.75" stroke-linecap="round"/><path d="M330.0 253.5 Q345 244.5 360.0 253.5 L366.0 318 L324.0 318 Z" fill="#3d6a8c"/><rect x="329.25" y="277.5" width="31.5" height="3.75" fill="#c9a85c" opacity="0.8"/><line x1="331.5" y1="256.5" x2="325.5" y2="288.0" stroke="#3d6a8c" stroke-width="6.75" stroke-linecap="round"/><circle cx="325.5" cy="288.0" r="3.75" fill="#d8a47f"/><line x1="358.5" y1="256.5" x2="364.5" y2="288.0" stroke="#3d6a8c" stroke-width="6.75" stroke-linecap="round"/><circle cx="364.5" cy="288.0" r="3.75" fill="#d8a47f"/><circle cx="345" cy="240.0" r="11.25" fill="#d8a47f"/><ellipse cx="345" cy="231.0" rx="12.75" ry="6.0" fill="#d6c79a"/><rect x="332.25" y="230.25" width="25.5" height="4.5" rx="2.25" fill="#d6c79a" opacity="0.9"/>
+<text x="300" y="383" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-style="italic" font-size="20" fill="#e9d8a6" opacity="0.9">Go</text>
+</svg>

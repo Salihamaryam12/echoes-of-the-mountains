@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 400" width="600" height="400" role="img" aria-label="Grandfather">
+<defs>
+<linearGradient id="bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0c2b27"/><stop offset="1" stop-color="#16443a"/></linearGradient>
+<radialGradient id="gl" cx="0.5" cy="0.4" r="0.6"><stop offset="0" stop-color="#e9d8a6" stop-opacity="0.16"/><stop offset="1" stop-color="#e9d8a6" stop-opacity="0"/></radialGradient>
+</defs>
+<rect width="600" height="400" fill="url(#bg)"/>
+<rect width="600" height="400" fill="url(#gl)"/>
+<path d="M0 290 L80 215 L140 262 L240 180 L330 268 L420 205 L500 262 L600 222 L600 400 L0 400Z" fill="#0b2420" opacity="0.9"/>
+<path d="M0 335 L110 290 L210 330 L320 280 L430 333 L520 298 L600 332 L600 400 L0 400Z" fill="#081a17"/>
+<path d="M0 332 Q150 322 300 332 T600 330 L600 400 L0 400Z" fill="#0a211d"/>
+<line x1="260.0" y1="332" x2="260.0" y2="254.0" stroke="#8b5a3c" stroke-width="5.0" stroke-linecap="round"/><path d="M210.0 246.0 Q230 234.0 250.0 246.0 L258.0 332 L202.0 332 Z" fill="#7d7f84"/><rect x="209.0" y="278.0" width="42.0" height="5.0" fill="#c9a85c" opacity="0.8"/><line x1="212.0" y1="250.0" x2="204.0" y2="292.0" stroke="#7d7f84" stroke-width="9.0" stroke-linecap="round"/><circle cx="204.0" cy="292.0" r="5.0" fill="#d8a47f"/><line x1="248.0" y1="250.0" x2="256.0" y2="292.0" stroke="#7d7f84" stroke-width="9.0" stroke-linecap="round"/><circle cx="256.0" cy="292.0" r="5.0" fill="#d8a47f"/><circle cx="230" cy="228.0" r="15.0" fill="#d8a47f"/><path d="M218.0 232.0 Q230 260.0 242.0 232.0 Z" fill="#e7e3d8"/><ellipse cx="230" cy="216.0" rx="17.0" ry="8.0" fill="#d6c79a"/><rect x="213.0" y="215.0" width="34.0" height="6.0" rx="3.0" fill="#d6c79a" opacity="0.9"/><path d="M268 232 q16 -10 0 -26" stroke="#e9d8a6" stroke-width="3" fill="none" opacity="0.8"/><path d="M282 226 q16 -10 0 -26" stroke="#e9d8a6" stroke-width="3" fill="none" opacity="0.6000000000000001"/><path d="M296 220 q16 -10 0 -26" stroke="#e9d8a6" stroke-width="3" fill="none" opacity="0.4"/><rect x="350" y="318" width="100" height="14" rx="7" fill="#8b5a3c" transform="rotate(8 400 325)"/><path d="M400 236.0 C424.0 272.0 436.0 296.0 419.2 322.4 C412.0 334.4 388.0 334.4 380.8 322.4 C364.0 296.0 388.0 278.0 400 236.0Z" fill="#e8923a"/><path d="M400 272.0 C414.4 292.4 420.4 308.0 409.6 322.4 C403.6 329.6 396.4 329.6 390.4 322.4 C379.6 308.0 394.0 294.8 400 272.0Z" fill="#e9d8a6"/>
+<text x="300" y="383" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-style="italic" font-size="20" fill="#e9d8a6" opacity="0.9">Grandfather</text>
+</svg>

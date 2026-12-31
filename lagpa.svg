@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 400" width="600" height="400" role="img" aria-label="Hand / Arm">
+<defs>
+<linearGradient id="bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0c2b27"/><stop offset="1" stop-color="#16443a"/></linearGradient>
+<radialGradient id="gl" cx="0.5" cy="0.4" r="0.6"><stop offset="0" stop-color="#e9d8a6" stop-opacity="0.16"/><stop offset="1" stop-color="#e9d8a6" stop-opacity="0"/></radialGradient>
+</defs>
+<rect width="600" height="400" fill="url(#bg)"/>
+<rect width="600" height="400" fill="url(#gl)"/>
+<path d="M0 290 L80 215 L140 262 L240 180 L330 268 L420 205 L500 262 L600 222 L600 400 L0 400Z" fill="#0b2420" opacity="0.9"/>
+<path d="M0 335 L110 290 L210 330 L320 280 L430 333 L520 298 L600 332 L600 400 L0 400Z" fill="#081a17"/>
+<path d="M0 332 Q150 322 300 332 T600 330 L600 400 L0 400Z" fill="#0a211d"/>
+<rect x="262" y="312" width="86" height="44" fill="#3d6a8c"/><rect x="250" y="205" width="112" height="112" rx="34" fill="#d8a47f"/><rect x="252" y="128" width="26" height="107" rx="13" fill="#d8a47f"/><rect x="280" y="108" width="26" height="127" rx="13" fill="#d8a47f"/><rect x="308" y="104" width="26" height="131" rx="13" fill="#d8a47f"/><rect x="336" y="122" width="26" height="113" rx="13" fill="#d8a47f"/><rect x="214" y="232" width="26" height="80" rx="13" fill="#d8a47f" transform="rotate(-38 227 272)"/><path d="M270 250 Q300 275 340 252" stroke="#b9805c" stroke-width="3" fill="none"/>
+<text x="300" y="383" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-style="italic" font-size="20" fill="#e9d8a6" opacity="0.9">Hand / Arm</text>
+</svg>

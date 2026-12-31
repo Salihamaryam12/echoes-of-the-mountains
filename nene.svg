@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 400" width="600" height="400" role="img" aria-label="Aunt">
+<defs>
+<linearGradient id="bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0c2b27"/><stop offset="1" stop-color="#16443a"/></linearGradient>
+<radialGradient id="gl" cx="0.5" cy="0.4" r="0.6"><stop offset="0" stop-color="#e9d8a6" stop-opacity="0.16"/><stop offset="1" stop-color="#e9d8a6" stop-opacity="0"/></radialGradient>
+</defs>
+<rect width="600" height="400" fill="url(#bg)"/>
+<rect width="600" height="400" fill="url(#gl)"/>
+<path d="M0 290 L80 215 L140 262 L240 180 L330 268 L420 205 L500 262 L600 222 L600 400 L0 400Z" fill="#0b2420" opacity="0.9"/>
+<path d="M0 335 L110 290 L210 330 L320 280 L430 333 L520 298 L600 332 L600 400 L0 400Z" fill="#081a17"/>
+<path d="M0 332 Q150 322 300 332 T600 330 L600 400 L0 400Z" fill="#0a211d"/>
+<path d="M213.9 235.4 L246.1 235.4 L269.1 332 L190.9 332 Z" fill="#2f7d6b"/><line x1="209.3" y1="237.7" x2="200.1" y2="286.0" stroke="#2f7d6b" stroke-width="10.35" stroke-linecap="round"/><circle cx="200.1" cy="286.0" r="5.75" fill="#d8a47f"/><line x1="250.7" y1="237.7" x2="301.3" y2="235.4" stroke="#2f7d6b" stroke-width="10.35" stroke-linecap="round"/><circle cx="301.3" cy="235.4" r="5.75" fill="#d8a47f"/><path d="M210.45 212.4 Q195.5 251.5 209.3 265.3 L225.4 244.60000000000002 Z" fill="#e9d8a6"/><circle cx="230" cy="212.4" r="20.7" fill="#e9d8a6"/><circle cx="233.45" cy="214.7" r="12.649999999999999" fill="#d8a47f"/><line x1="290" y1="238" x2="420" y2="238" stroke="#c9a85c" stroke-width="6" stroke-linecap="round"/><ellipse cx="345" cy="214" rx="25.2" ry="20.4" fill="#b8864a"/><rect x="333.0" y="187.6" width="24.0" height="8.4" rx="3.5999999999999996" fill="#a2733c"/><circle cx="345" cy="185.2" r="3.5999999999999996" fill="#e9d8a6"/><path d="M366.6 210.4 Q390.6 193.6 382.2 182.8 L376.2 187.6 Q381.0 196.0 365.4 205.6Z" fill="#b8864a"/><path d="M322.2 205.6 Q299.4 204.4 305.4 222.4 Q309.0 229.6 323.4 224.8" stroke="#a2733c" stroke-width="4.2" fill="none"/><path d="M385.0 215.0 Q400 241.0 415.0 215.0Z" fill="#e7dcc3"/><ellipse cx="400" cy="215.0" rx="15.0" ry="3.5" fill="#a5662f"/><rect x="395.5" y="229.0" width="9.0" height="3.0" rx="1.0" fill="#e7dcc3"/>
+<text x="300" y="383" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-style="italic" font-size="20" fill="#e9d8a6" opacity="0.9">Aunt</text>
+</svg>

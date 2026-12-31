@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 400" width="600" height="400" role="img" aria-label="Five">
+<defs>
+<linearGradient id="bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0c2b27"/><stop offset="1" stop-color="#16443a"/></linearGradient>
+<radialGradient id="gl" cx="0.5" cy="0.4" r="0.6"><stop offset="0" stop-color="#e9d8a6" stop-opacity="0.16"/><stop offset="1" stop-color="#e9d8a6" stop-opacity="0"/></radialGradient>
+</defs>
+<rect width="600" height="400" fill="url(#bg)"/>
+<rect width="600" height="400" fill="url(#gl)"/>
+<path d="M0 290 L80 215 L140 262 L240 180 L330 268 L420 205 L500 262 L600 222 L600 400 L0 400Z" fill="#0b2420" opacity="0.9"/>
+<path d="M0 335 L110 290 L210 330 L320 280 L430 333 L520 298 L600 332 L600 400 L0 400Z" fill="#081a17"/>
+<path d="M0 332 Q150 322 300 332 T600 330 L600 400 L0 400Z" fill="#0a211d"/>
+<text x="300" y="150" text-anchor="middle" font-family="Georgia, serif" font-size="96" fill="#f4efe0" opacity="0.95">5</text><circle cx="176" cy="260" r="24" fill="#e8923a"/><path d="M161.6 255.2 Q166.4 243.2 176 242.0" stroke="#f6c27a" stroke-width="3.3600000000000003" fill="none" stroke-linecap="round"/><path d="M176 236 Q188.0 224.0 195.2 233.6 Q185.6 240.8 176 236Z" fill="#6fa86b"/><circle cx="238" cy="260" r="24" fill="#e8923a"/><path d="M223.6 255.2 Q228.4 243.2 238 242.0" stroke="#f6c27a" stroke-width="3.3600000000000003" fill="none" stroke-linecap="round"/><path d="M238 236 Q250.0 224.0 257.2 233.6 Q247.6 240.8 238 236Z" fill="#6fa86b"/><circle cx="300" cy="260" r="24" fill="#e8923a"/><path d="M285.6 255.2 Q290.4 243.2 300 242.0" stroke="#f6c27a" stroke-width="3.3600000000000003" fill="none" stroke-linecap="round"/><path d="M300 236 Q312.0 224.0 319.2 233.6 Q309.6 240.8 300 236Z" fill="#6fa86b"/><circle cx="362" cy="260" r="24" fill="#e8923a"/><path d="M347.6 255.2 Q352.4 243.2 362 242.0" stroke="#f6c27a" stroke-width="3.3600000000000003" fill="none" stroke-linecap="round"/><path d="M362 236 Q374.0 224.0 381.2 233.6 Q371.6 240.8 362 236Z" fill="#6fa86b"/><circle cx="424" cy="260" r="24" fill="#e8923a"/><path d="M409.6 255.2 Q414.4 243.2 424 242.0" stroke="#f6c27a" stroke-width="3.3600000000000003" fill="none" stroke-linecap="round"/><path d="M424 236 Q436.0 224.0 443.2 233.6 Q433.6 240.8 424 236Z" fill="#6fa86b"/>
+<text x="300" y="383" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-style="italic" font-size="20" fill="#e9d8a6" opacity="0.9">Five</text>
+</svg>

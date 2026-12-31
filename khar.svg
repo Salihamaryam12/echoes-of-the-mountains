@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 400" width="600" height="400" role="img" aria-label="Fort">
+<defs>
+<linearGradient id="bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0c2b27"/><stop offset="1" stop-color="#16443a"/></linearGradient>
+<radialGradient id="gl" cx="0.5" cy="0.4" r="0.6"><stop offset="0" stop-color="#e9d8a6" stop-opacity="0.16"/><stop offset="1" stop-color="#e9d8a6" stop-opacity="0"/></radialGradient>
+</defs>
+<rect width="600" height="400" fill="url(#bg)"/>
+<rect width="600" height="400" fill="url(#gl)"/>
+<path d="M0 290 L80 215 L140 262 L240 180 L330 268 L420 205 L500 262 L600 222 L600 400 L0 400Z" fill="#0b2420" opacity="0.9"/>
+<path d="M0 335 L110 290 L210 330 L320 280 L430 333 L520 298 L600 332 L600 400 L0 400Z" fill="#081a17"/>
+<path d="M0 332 Q150 322 300 332 T600 330 L600 400 L0 400Z" fill="#0a211d"/>
+<path d="M110 332 L200 250 L400 250 L490 332Z" fill="#5f6f68"/><rect x="210" y="190" width="180" height="62" fill="#9b9078"/><rect x="210" y="178" width="16" height="14" fill="#9b9078"/><rect x="236" y="178" width="16" height="14" fill="#9b9078"/><rect x="262" y="178" width="16" height="14" fill="#9b9078"/><rect x="288" y="178" width="16" height="14" fill="#9b9078"/><rect x="314" y="178" width="16" height="14" fill="#9b9078"/><rect x="340" y="178" width="16" height="14" fill="#9b9078"/><rect x="366" y="178" width="16" height="14" fill="#9b9078"/><rect x="270" y="125" width="60" height="70" fill="#a89c82"/><rect x="270" y="113" width="16" height="14" fill="#a89c82"/><rect x="292" y="113" width="16" height="14" fill="#a89c82"/><rect x="314" y="113" width="16" height="14" fill="#a89c82"/><path d="M282 252 V225 Q282 212 300 212 Q318 212 318 225 V252Z" fill="#2a1d15"/><line x1="300" y1="113" x2="300" y2="72" stroke="#6b4a32" stroke-width="3"/><path d="M300 72 L335 84 L300 96Z" fill="#b5533c"/><rect x="232" y="212" width="6" height="22" fill="#2a1d15"/><rect x="366" y="212" width="6" height="22" fill="#2a1d15"/>
+<text x="300" y="383" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-style="italic" font-size="20" fill="#e9d8a6" opacity="0.9">Fort</text>
+</svg>

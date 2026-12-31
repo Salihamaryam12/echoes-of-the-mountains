@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 400" width="600" height="400" role="img" aria-label="Woman / Wife">
+<defs>
+<linearGradient id="bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0c2b27"/><stop offset="1" stop-color="#16443a"/></linearGradient>
+<radialGradient id="gl" cx="0.5" cy="0.4" r="0.6"><stop offset="0" stop-color="#e9d8a6" stop-opacity="0.16"/><stop offset="1" stop-color="#e9d8a6" stop-opacity="0"/></radialGradient>
+</defs>
+<rect width="600" height="400" fill="url(#bg)"/>
+<rect width="600" height="400" fill="url(#gl)"/>
+<path d="M0 290 L80 215 L140 262 L240 180 L330 268 L420 205 L500 262 L600 222 L600 400 L0 400Z" fill="#0b2420" opacity="0.9"/>
+<path d="M0 335 L110 290 L210 330 L320 280 L430 333 L520 298 L600 332 L600 400 L0 400Z" fill="#081a17"/>
+<path d="M0 332 Q150 322 300 332 T600 330 L600 400 L0 400Z" fill="#0a211d"/>
+<path d="M214.8 221.60000000000002 L256.2 226.2 L251.6 292.9 L217.1 286.0Z" fill="#b07a52"/><line x1="217.1" y1="230.8" x2="253.9" y2="235.4" stroke="#7a4a30" stroke-width="2"/><line x1="217.1" y1="248.05" x2="253.9" y2="252.65" stroke="#7a4a30" stroke-width="2"/><line x1="217.1" y1="265.3" x2="253.9" y2="269.9" stroke="#7a4a30" stroke-width="2"/><line x1="217.1" y1="282.55" x2="253.9" y2="287.15" stroke="#7a4a30" stroke-width="2"/><circle cx="224.0" cy="217.0" r="10.35" fill="#6fa86b"/><circle cx="237.8" cy="217.0" r="10.35" fill="#6fa86b"/><circle cx="251.6" cy="217.0" r="10.35" fill="#6fa86b"/><path d="M253.9 235.4 L286.1 235.4 L309.1 332 L230.9 332 Z" fill="#2f7d6b"/><line x1="249.3" y1="237.7" x2="240.1" y2="286.0" stroke="#2f7d6b" stroke-width="10.35" stroke-linecap="round"/><circle cx="240.1" cy="286.0" r="5.75" fill="#d8a47f"/><line x1="290.7" y1="237.7" x2="299.9" y2="286.0" stroke="#2f7d6b" stroke-width="10.35" stroke-linecap="round"/><circle cx="299.9" cy="286.0" r="5.75" fill="#d8a47f"/><path d="M250.45 212.4 Q235.5 251.5 249.3 265.3 L265.4 244.60000000000002 Z" fill="#9c4a5a"/><circle cx="270" cy="212.4" r="20.7" fill="#9c4a5a"/><circle cx="273.45" cy="214.7" r="12.649999999999999" fill="#d8a47f"/><path d="M256.2 228.5 L281.5 240.0" stroke="#c9a85c" stroke-width="3"/>
+<text x="300" y="383" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-style="italic" font-size="20" fill="#e9d8a6" opacity="0.9">Woman / Wife</text>
+</svg>

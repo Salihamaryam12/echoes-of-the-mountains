@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 400" width="600" height="400" role="img" aria-label="Keep">
+<defs>
+<linearGradient id="bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0c2b27"/><stop offset="1" stop-color="#16443a"/></linearGradient>
+<radialGradient id="gl" cx="0.5" cy="0.4" r="0.6"><stop offset="0" stop-color="#e9d8a6" stop-opacity="0.16"/><stop offset="1" stop-color="#e9d8a6" stop-opacity="0"/></radialGradient>
+</defs>
+<rect width="600" height="400" fill="url(#bg)"/>
+<rect width="600" height="400" fill="url(#gl)"/>
+<path d="M0 290 L80 215 L140 262 L240 180 L330 268 L420 205 L500 262 L600 222 L600 400 L0 400Z" fill="#0b2420" opacity="0.9"/>
+<path d="M0 335 L110 290 L210 330 L320 280 L430 333 L520 298 L600 332 L600 400 L0 400Z" fill="#081a17"/>
+<path d="M0 332 Q150 322 300 332 T600 330 L600 400 L0 400Z" fill="#0a211d"/>
+<rect x="190" y="210" width="220" height="110" fill="#8b5a3c"/><path d="M190 210 Q300 130 410 210Z" fill="#b07a52"/><line x1="230" y1="215" x2="230" y2="320" stroke="#5a3a28" stroke-width="2"/><line x1="270" y1="215" x2="270" y2="320" stroke="#5a3a28" stroke-width="2"/><line x1="330" y1="215" x2="330" y2="320" stroke="#5a3a28" stroke-width="2"/><line x1="370" y1="215" x2="370" y2="320" stroke="#5a3a28" stroke-width="2"/><rect x="190" y="245" width="220" height="10" fill="#c9a85c"/><rect x="190" y="290" width="220" height="10" fill="#c9a85c"/><rect x="284" y="236" width="32" height="38" rx="5" fill="#e9d8a6"/><circle cx="300" cy="252" r="5" fill="#0a1f1c"/><circle cx="250" cy="170" r="16" fill="#e8923a"/><path d="M240.4 166.8 Q243.6 158.8 250 158.0" stroke="#f6c27a" stroke-width="2.24" fill="none" stroke-linecap="round"/><path d="M250 154 Q258.0 146.0 262.8 152.4 Q256.4 157.2 250 154Z" fill="#6fa86b"/><circle cx="300" cy="155" r="16" fill="#e8923a"/><path d="M290.4 151.8 Q293.6 143.8 300 143.0" stroke="#f6c27a" stroke-width="2.24" fill="none" stroke-linecap="round"/><path d="M300 139 Q308.0 131.0 312.8 137.4 Q306.4 142.2 300 139Z" fill="#6fa86b"/><circle cx="350" cy="170" r="16" fill="#e8923a"/><path d="M340.4 166.8 Q343.6 158.8 350 158.0" stroke="#f6c27a" stroke-width="2.24" fill="none" stroke-linecap="round"/><path d="M350 154 Q358.0 146.0 362.8 152.4 Q356.4 157.2 350 154Z" fill="#6fa86b"/>
+<text x="300" y="383" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-style="italic" font-size="20" fill="#e9d8a6" opacity="0.9">Keep</text>
+</svg>

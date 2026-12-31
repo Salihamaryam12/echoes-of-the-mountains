@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 400" width="600" height="400" role="img" aria-label="Son">
+<defs>
+<linearGradient id="bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0c2b27"/><stop offset="1" stop-color="#16443a"/></linearGradient>
+<radialGradient id="gl" cx="0.5" cy="0.4" r="0.6"><stop offset="0" stop-color="#e9d8a6" stop-opacity="0.16"/><stop offset="1" stop-color="#e9d8a6" stop-opacity="0"/></radialGradient>
+</defs>
+<rect width="600" height="400" fill="url(#bg)"/>
+<rect width="600" height="400" fill="url(#gl)"/>
+<path d="M0 290 L80 215 L140 262 L240 180 L330 268 L420 205 L500 262 L600 222 L600 400 L0 400Z" fill="#0b2420" opacity="0.9"/>
+<path d="M0 335 L110 290 L210 330 L320 280 L430 333 L520 298 L600 332 L600 400 L0 400Z" fill="#081a17"/>
+<path d="M0 332 Q150 322 300 332 T600 330 L600 400 L0 400Z" fill="#0a211d"/>
+<rect x="390" y="200" width="160" height="130" fill="#5f6f68"/><rect x="386" y="192" width="168" height="10" fill="#8b5a3c"/><rect x="418.8" y="245.5" width="32.0" height="39.0" fill="#f0c36a"/><rect x="486.0" y="258.5" width="35.2" height="71.5" fill="#2a1d15"/><path d="M232.0 254.6 Q250 243.8 268.0 254.6 L275.2 332 L224.8 332 Z" fill="#e8923a"/><rect x="231.1" y="283.4" width="37.800000000000004" height="4.5" fill="#c9a85c" opacity="0.8"/><line x1="233.8" y1="258.2" x2="226.6" y2="296.0" stroke="#e8923a" stroke-width="8.1" stroke-linecap="round"/><circle cx="226.6" cy="296.0" r="4.5" fill="#d8a47f"/><line x1="266.2" y1="258.2" x2="291.4" y2="222.2" stroke="#e8923a" stroke-width="8.1" stroke-linecap="round"/><circle cx="291.4" cy="222.2" r="4.5" fill="#d8a47f"/><circle cx="250" cy="238.39999999999998" r="13.5" fill="#d8a47f"/><ellipse cx="250" cy="227.6" rx="15.3" ry="7.2" fill="#d6c79a"/><rect x="234.7" y="226.7" width="30.6" height="5.4" rx="2.7" fill="#d6c79a" opacity="0.9"/>
+<text x="300" y="383" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-style="italic" font-size="20" fill="#e9d8a6" opacity="0.9">Son</text>
+</svg>

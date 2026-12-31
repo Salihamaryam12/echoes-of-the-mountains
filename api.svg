@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 400" width="600" height="400" role="img" aria-label="Grandmother">
+<defs>
+<linearGradient id="bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0c2b27"/><stop offset="1" stop-color="#16443a"/></linearGradient>
+<radialGradient id="gl" cx="0.5" cy="0.4" r="0.6"><stop offset="0" stop-color="#e9d8a6" stop-opacity="0.16"/><stop offset="1" stop-color="#e9d8a6" stop-opacity="0"/></radialGradient>
+</defs>
+<rect width="600" height="400" fill="url(#bg)"/>
+<rect width="600" height="400" fill="url(#gl)"/>
+<path d="M0 290 L80 215 L140 262 L240 180 L330 268 L420 205 L500 262 L600 222 L600 400 L0 400Z" fill="#0b2420" opacity="0.9"/>
+<path d="M0 335 L110 290 L210 330 L320 280 L430 333 L520 298 L600 332 L600 400 L0 400Z" fill="#081a17"/>
+<path d="M0 332 Q150 322 300 332 T600 330 L600 400 L0 400Z" fill="#0a211d"/>
+<path d="M245.3 243.8 L274.7 243.8 L295.7 332 L224.3 332 Z" fill="#7d5a8c"/><line x1="241.1" y1="245.89999999999998" x2="232.7" y2="290.0" stroke="#7d5a8c" stroke-width="9.450000000000001" stroke-linecap="round"/><circle cx="232.7" cy="290.0" r="5.25" fill="#d8a47f"/><line x1="278.9" y1="245.89999999999998" x2="325.1" y2="243.8" stroke="#7d5a8c" stroke-width="9.450000000000001" stroke-linecap="round"/><circle cx="325.1" cy="243.8" r="5.25" fill="#d8a47f"/><path d="M242.15 222.8 Q228.5 258.5 241.1 271.1 L255.8 252.2 Z" fill="#e9d8a6"/><circle cx="260" cy="222.8" r="18.900000000000002" fill="#e9d8a6"/><circle cx="263.15" cy="224.89999999999998" r="11.55" fill="#d8a47f"/><line x1="340" y1="244" x2="352" y2="310" stroke="#8b5a3c" stroke-width="4"/><ellipse cx="348" cy="290" rx="13" ry="4" fill="#e9d8a6"/><path d="M326 244 L340 250" stroke="#f4efe0" stroke-width="2"/><path d="M352 300 Q370 296 382 306" stroke="#f4efe0" stroke-width="2" fill="none"/><circle cx="395" cy="308" r="22" fill="#f4efe0"/><path d="M380 300 Q395 290 410 302" stroke="#c9c2b0" stroke-width="2" fill="none"/>
+<text x="300" y="383" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-style="italic" font-size="20" fill="#e9d8a6" opacity="0.9">Grandmother</text>
+</svg>
